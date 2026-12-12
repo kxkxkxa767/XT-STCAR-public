@@ -1,0 +1,41 @@
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+build/
+install/
+log/
+tmp/
+toolchains/
+sysroot/
+backups/
+bags/
+*.bag
+*.db3
+*.mcap
+*.img
+*.iso
+.env
+target/
+.venv-model/
+.pytest_cache/
+dist/
+models/
+work/
+*.pt
+*.onnx
+
+# Local credentials and additional virtual environments
+.env.*
+!.env.example
+.venv-*/
+
+# Vehicle console runtime credentials and recordings
+/access.json
+/recordings/
+/web/vehicle-console/access.json
+/web/vehicle-console/recordings/
+
+# Camera calibration captures (raw images, 2026-10-31)
+/calibration/

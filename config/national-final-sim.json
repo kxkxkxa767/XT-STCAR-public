@@ -1,0 +1,115 @@
+{
+  "camera": {
+    "capture_age_s": 0.15,
+    "fps": 3.6,
+    "latency_s": 0.24,
+    "loc_capture_age_s": 0.035,
+    "loc_fps": 9.93,
+    "loc_latency_s": 0.04,
+    "outdoor_rail": true,
+    "red_duration_s": 5.0,
+    "red_on_delay_s": 0.8,
+    "render_lamp_housing": true,
+    "rust_cam_loc": true,
+    "use_housing_range": true
+  },
+  "degrade_seed": 7101476,
+  "label": "national-final-blue",
+  "layout": {
+    "beam_gap_m": 1.0,
+    "cone1_x_m": 6.0,
+    "cone1_y_m": 2.2,
+    "cone2_x_m": 2.0,
+    "cone2_y_m": 1.8,
+    "gantry_x_m": 4.8,
+    "lane_width_m": 0.9,
+    "length_m": 8.0,
+    "light_divider_m": 3.2,
+    "light_width_m": 0.9,
+    "start_divider_m": 3.2,
+    "start_x_m": 0.4,
+    "start_y_m": 0.46,
+    "stripe_x_m": 2.8,
+    "width_m": 4.0,
+    "middle_cone_x_m": 4.0,
+    "middle_cone_y_m": 2.0,
+    "housing_bottom_m": 0.4,
+    "housing_height_m": 0.17,
+    "housing_width_m": 0.6
+  },
+  "light_max_wait_s": 10,
+  "max_seconds": 65.0,
+  "plant": {
+    "brake_decel_mps2": 1.1642,
+    "brake_speed_gain_per_s": 1.4121,
+    "coast_decel_mps2": 0.6,
+    "drive_accel_max_mps2": 5.05,
+    "motor_delay_s": 0.056,
+    "resistance_scale": 1.0,
+    "response_table": [
+      [
+        1530.0,
+        2.5
+      ],
+      [
+        1550.0,
+        2.98
+      ],
+      [
+        1570.0,
+        1.0
+      ],
+      [
+        1600.0,
+        0.7
+      ],
+      [
+        1650.0,
+        0.7
+      ]
+    ],
+    "servo_delay_s": 0.1,
+    "servo_rate_cap_pwm_s": 2200,
+    "servo_tau_s": 0.06,
+    "speed_table": [
+      [
+        1530.0,
+        0.4
+      ],
+      [
+        1550.0,
+        1.814
+      ],
+      [
+        1570.0,
+        2.34
+      ],
+      [
+        1600.0,
+        3.837
+      ],
+      [
+        1650.0,
+        5.8
+      ]
+    ],
+    "steering_gain": 1.2,
+    "steering_gain_left": 1.5,
+    "traction_mu": 0.6,
+    "turn_scrub": 0.06
+  },
+  "seed": 71,
+  "sensors": {
+    "imu_lever_arm_m": 0.19,
+    "imu_spikes": {
+      "accel_peak_m_s2": 6.5,
+      "gyro_peak_rad_s": 2.1,
+      "seed": 23090
+    },
+    "lidar_clockwise_yaw_bins": 5,
+    "lidar_regime": "R1",
+    "range_noise_m": 0.008,
+    "reflective_light_posts": true,
+    "scan_distortion": 1.0
+  }
+}

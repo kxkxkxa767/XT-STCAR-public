@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>xt_stcar_race</name>
+  <version>0.1.0</version>
+  <description>Rust race controller and independent ROS2 chassis/lidar nodes.</description>
+  <maintainer email="kxkxkxa767@users.noreply.github.com">XT-STCAR</maintainer>
+  <license>Proprietary</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <exec_depend>rcl</exec_depend>
+  <exec_depend>rmw_fastrtps_cpp</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>launch_ros</exec_depend>
+  <export><build_type>ament_cmake</build_type></export>
+</package>

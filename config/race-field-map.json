@@ -1,0 +1,15 @@
+{
+  "field_size_m": [8.0, 4.0],
+  "start_zone_upper_right_m": [0.8, 0.9],
+  "finish_zone_lower_left_m": [7.2, 3.1],
+  "start_divider_tip_m": [3.2, 0.9],
+  "finish_divider_tip_m": [4.8, 3.1],
+  "right_cone_m": [6.0, 2.2],
+  "middle_cone_m": [4.0, 2.0],
+  "left_cone_m": [2.0, 1.8],
+  "cone_height_and_base_side_m": [0.63, 0.28],
+  "beam_and_gantry_x_m": [3.8, 4.8],
+  "lamp_housing_bottom_top_m": [0.4, 0.57],
+  "crosswalk_paper_x_m": [2.8, 3.097],
+  "crosswalk_paper_width_and_gap_m": [0.105, 0.105]
+}

@@ -1,0 +1,8 @@
+[package]
+name = "xt-stcar-camera-pixels"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[lints.rust]
+unsafe_code = "forbid"

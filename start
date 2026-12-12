@@ -1,0 +1,8 @@
+#!/bin/sh
+# The loader needs the ROS directories before the launcher's main() runs.
+ros_libs=/opt/ros/humble/lib/riscv64-linux-gnu:/opt/ros/humble/lib
+if [ -n "$LD_LIBRARY_PATH" ]; then
+    ros_libs="$ros_libs:$LD_LIBRARY_PATH"
+fi
+export LD_LIBRARY_PATH="$ros_libs"
+exec "$HOME/xt-stcar-n10/current/route-engine" start "$@"

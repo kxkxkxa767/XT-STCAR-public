@@ -1,0 +1,17 @@
+[package]
+name = "xt-stcar-robot-runner"
+default-run = "vehicle-bridge"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+xt-stcar-device-io = { path = "../device-io" }
+xt-stcar-robot-core = { path = "../robot-core" }
+serde.workspace = true
+serde_json.workspace = true
+rustix = { version = "=1.1.4", features = ["fs"] }
+
+[lints]
+workspace = true
