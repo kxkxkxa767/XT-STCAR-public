@@ -1,4 +1,4 @@
-# XT-STCAR · N10
+# XT-STCAR 
 
 运行在 Muse Pi Pro（SpacemiT K1）上的 RISC-V 轻量无人车程序。这个仓库从 2026 年全国总决赛实际使用的 **1 号程序**（`19c012f`）独立整理，面向 LSLIDAR N10。仓库包含 Rust 比赛控制器、ROS 2 硬件节点、网页驾驶台和闭环仿真器。
 
